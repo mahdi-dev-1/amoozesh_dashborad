@@ -1,0 +1,152 @@
+/* رنگ‌ها: آبی پررنگ */
+:root {
+    --blue-dark: #0b2a6f;
+    --blue: #1e4fc2;
+    --blue-light: #dbe6fb;
+    --bg: #eef2fa;
+    --text: #1b2437;
+    --red: #c0392b;
+    --green: #1e8449;
+}
+
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: Tahoma, "Segoe UI", sans-serif;
+    font-size: 15px;
+}
+
+a { color: var(--blue); }
+
+/* نوار بالا */
+.topbar {
+    background: var(--blue-dark);
+    color: #fff;
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    padding: 0 24px;
+    flex-wrap: wrap;
+}
+.topbar .brand { font-weight: bold; font-size: 18px; padding: 14px 0; }
+.topbar nav { flex: 1; display: flex; gap: 4px; }
+.topbar nav a {
+    color: #cfdcff;
+    text-decoration: none;
+    padding: 16px 14px;
+}
+.topbar nav a:hover, .topbar nav a.active { background: var(--blue); color: #fff; }
+.topbar .who a {
+    color: #fff;
+    background: var(--blue);
+    padding: 6px 12px;
+    border-radius: 6px;
+    text-decoration: none;
+    margin-right: 10px;
+}
+
+.container { max-width: 1100px; margin: 24px auto; padding: 0 16px; }
+
+h2 { color: var(--blue-dark); border-right: 5px solid var(--blue); padding-right: 10px; }
+h3 { color: var(--blue); }
+h3 small { color: var(--text); font-weight: normal; }
+.muted { color: #66708a; }
+
+/* پیام‌ها */
+.alert { padding: 12px 16px; border-radius: 8px; margin: 12px 0; }
+.alert.success { background: #d9f2e3; color: var(--green); }
+.alert.error { background: #fbdcd8; color: var(--red); }
+.alert.warning { background: #fff2cc; color: #8a6500; }
+
+/* دکمه‌ها */
+.btn {
+    display: inline-block;
+    background: var(--blue);
+    color: #fff;
+    border: 0;
+    border-radius: 6px;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 15px;
+    text-decoration: none;
+}
+.btn:hover { background: var(--blue-dark); }
+.btn.small { padding: 5px 12px; font-size: 13px; }
+.btn.danger { background: var(--red); }
+.btn:disabled { background: #a7b3cc; cursor: not-allowed; }
+
+/* جدول‌ها */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    margin-bottom: 20px;
+}
+th { background: var(--blue); color: #fff; text-align: right; }
+th, td { padding: 10px 12px; border-bottom: 1px solid var(--blue-light); }
+tr:hover td { background: #f4f7fe; }
+td form { margin: 0; }
+
+/* کارت‌های آماری */
+.cards { display: flex; gap: 14px; flex-wrap: wrap; margin-bottom: 16px; }
+.card {
+    background: #fff;
+    border-top: 4px solid var(--blue);
+    border-radius: 8px;
+    padding: 12px 20px;
+    min-width: 160px;
+}
+.card span { display: block; color: #66708a; font-size: 13px; }
+.card b { font-size: 26px; color: var(--blue-dark); }
+
+.badge { padding: 2px 10px; border-radius: 10px; color: #fff; font-size: 13px; }
+.badge.green { background: var(--green); }
+.badge.red { background: var(--red); }
+
+/* برنامه هفتگی */
+table.week td { vertical-align: top; width: 16.6%; min-height: 80px; }
+.slot {
+    background: var(--blue-light);
+    border-right: 4px solid var(--blue);
+    border-radius: 6px;
+    padding: 6px 8px;
+    margin-bottom: 8px;
+    font-size: 13px;
+}
+.slot span { display: block; color: #3a4666; }
+
+/* فرم‌ها */
+input[type=text], input[type=password], select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #b6c4e6;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 15px;
+    margin: 6px 0 14px;
+}
+.search { max-width: 400px; background: #fff; margin-bottom: 14px; }
+
+/* صفحه ورود */
+.login-box {
+    max-width: 380px;
+    margin: 60px auto;
+    background: #fff;
+    border-top: 6px solid var(--blue);
+    border-radius: 10px;
+    padding: 24px 28px;
+}
+.login-box h1 { color: var(--blue-dark); font-size: 21px; text-align: center; margin-top: 0; }
+.login-box label { font-size: 14px; }
+.login-box .btn { width: 100%; }
+.login-box .muted { font-size: 12px; text-align: center; }
+
+@media (max-width: 800px) {
+    table { display: block; overflow-x: auto; }
+}
